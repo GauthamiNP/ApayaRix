@@ -1,0 +1,38 @@
+:root { --panel:#111419; --line:#232830; --ink:#f2f4f7; --muted:#949ca8; --red:#f0405c; --orange:#f39a2d;
+  --green:#1fc98a; --cyan:#27bfe6; --violet:#9184ff; }
+[data-testid="stHeader"] { background:transparent; }
+[data-testid="stMainBlockContainer"] { padding:2.2rem 2.2rem 3rem; max-width:1500px; }
+[data-testid="stSidebar"] { border-right:1px solid var(--line); }
+[data-testid="stSidebarNavLink"] { border-radius:10px; padding:.55rem .7rem; border:1px solid transparent; }
+[data-testid="stSidebarNavLink"][aria-current="page"] { background:rgba(240,64,92,.13); border-color:rgba(240,64,92,.3); }
+[data-testid="stSidebarNavLink"][aria-current="page"] span { color:#ff7d92; }
+[class*="st-key-panel_"] { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:1.15rem 1.25rem; }
+.tp-title { font-size:1.6rem; font-weight:700; color:var(--ink); line-height:1.25; }
+.tp-sub { color:var(--muted); font-size:.9rem; }
+.tp-pill { display:inline-block; border-radius:99px; padding:.15rem .65rem; font-size:.78rem; font-weight:600; white-space:nowrap; }
+.tp-red { color:#ff7d92; background:rgba(240,64,92,.15); } .tp-orange { color:#f7b058; background:rgba(243,154,45,.15); }
+.tp-green { color:#3fdca2; background:rgba(31,201,138,.13); } .tp-cyan { color:#5bd3f1; background:rgba(39,191,230,.13); }
+.tp-violet { color:#afa5ff; background:rgba(145,132,255,.15); } .tp-gray { color:#b4bbc5; background:rgba(148,156,168,.14); }
+.tp-kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(185px,1fr)); gap:1rem; }
+.tp-kpi { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:1rem 1.15rem; display:flex; justify-content:space-between; gap:.6rem; }
+.tp-kpi.hero { background:linear-gradient(135deg,rgba(240,64,92,.24),rgba(240,64,92,.09)); border-color:rgba(240,64,92,.38); }
+.tp-label { color:var(--muted); font-size:.84rem; } .tp-value { color:var(--ink); font-size:1.65rem; font-weight:700; line-height:1.35; }
+.tp-kpi.hero .tp-value { color:#ff7d92; }
+.tp-note { color:var(--muted); font-size:.79rem; }
+.tp-icon { font-family:"Material Symbols Rounded"; font-size:1.3rem; line-height:1; width:2.4rem; height:2.4rem; flex:none; border-radius:9px;
+  display:flex; align-items:center; justify-content:center; font-feature-settings:"liga"; }
+.tp-h { color:var(--ink); font-weight:700; font-size:1.06rem; }
+.tp-row { display:flex; justify-content:space-between; align-items:center; gap:.7rem; border:1px solid var(--line); border-radius:10px; padding:.6rem .85rem; margin-top:.55rem; color:var(--ink); }
+.tp-row.hot { background:rgba(240,64,92,.1); border-color:rgba(240,64,92,.28); }
+.tp-row b { font-variant-numeric:tabular-nums; } .tp-id { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.86rem; }
+.tp-barrow { margin-top:.95rem; color:var(--ink); font-size:.92rem; } .tp-barrow div:first-child { display:flex; justify-content:space-between; }
+.tp-track { height:7px; border-radius:9px; background:#242931; margin-top:.4rem; overflow:hidden; } .tp-track i { display:block; height:100%; border-radius:9px; }
+.tp-tiles { display:grid; grid-template-columns:1fr 1fr; gap:.7rem; margin-top:.8rem; }
+.tp-tile { background:#161a20; border:1px solid var(--line); border-radius:11px; padding:.85rem .5rem; text-align:center; }
+.tp-tile b { display:block; font-size:1.35rem; }
+.tp-tile.red b { color:#ff7d92; } .tp-tile.orange b { color:#f7b058; } .tp-tile.green b { color:#3fdca2; } .tp-tile.cyan b { color:#5bd3f1; } .tp-tile.violet b { color:#afa5ff; } .tp-tile.gray b { color:var(--ink); }
+.tp-risk { background:rgba(240,64,92,.1); border:1px solid rgba(240,64,92,.28); border-radius:12px; padding:.9rem 1rem; color:var(--ink); margin-top:.6rem; }
+.tp-risk.orange { background:rgba(243,154,45,.09); border-color:rgba(243,154,45,.28); } .tp-risk.green { background:rgba(31,201,138,.08); border-color:rgba(31,201,138,.25); }
+.tp-risk .top { display:flex; justify-content:space-between; align-items:baseline; } .tp-risk .top b { font-size:1.45rem; }
+.tp-facts { display:grid; grid-template-columns:1fr 1fr; gap:.9rem 1rem; margin:1rem 0 .3rem; color:var(--ink); }
+.tp-legend { display:flex; gap:1.2rem; color:var(--ink); font-size:.84rem; } .tp-legend i { display:inline-block; width:1.5rem; margin-right:.45rem; vertical-align:middle; }
